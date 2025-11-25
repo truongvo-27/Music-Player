@@ -1,0 +1,12 @@
+../Core/Src/application/sys_player_manager.c:25:6:sys_player_manager_init	1
+../Core/Src/application/sys_player_manager.c:32:6:sys_play_song	3
+../Core/Src/application/sys_player_manager.c:43:6:sys_pause_song	2
+../Core/Src/application/sys_player_manager.c:49:6:sys_next_song	3
+../Core/Src/application/sys_player_manager.c:60:6:sys_previous_song	3
+../Core/Src/application/sys_player_manager.c:71:6:sys_volume_up	1
+../Core/Src/application/sys_player_manager.c:76:6:sys_volume_down	1
+../Core/Src/application/sys_player_manager.c:81:6:sys_play_normal_mode	2
+../Core/Src/application/sys_player_manager.c:94:6:sys_play_loop_song_mode	1
+../Core/Src/application/sys_player_manager.c:99:6:sys_play_loop_all_mode	2
+../Core/Src/application/sys_player_manager.c:109:6:sys_play_random_mode	1
+../Core/Src/application/sys_player_manager.c:115:6:sys_resume_song	1

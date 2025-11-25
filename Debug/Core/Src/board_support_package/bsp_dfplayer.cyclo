@@ -1,0 +1,14 @@
+../Core/Src/board_support_package/bsp_dfplayer.c:32:6:bsp_dfplayer_init	3
+../Core/Src/board_support_package/bsp_dfplayer.c:42:6:bsp_dfplayer_play	1
+../Core/Src/board_support_package/bsp_dfplayer.c:47:6:bsp_dfplayer_play_track	1
+../Core/Src/board_support_package/bsp_dfplayer.c:52:6:bsp_dfplayer_pause	1
+../Core/Src/board_support_package/bsp_dfplayer.c:57:6:bsp_dfplayer_next_song	1
+../Core/Src/board_support_package/bsp_dfplayer.c:62:6:bsp_dfplayer_previous_song	1
+../Core/Src/board_support_package/bsp_dfplayer.c:67:6:bsp_dfplayer_increase_volume	1
+../Core/Src/board_support_package/bsp_dfplayer.c:72:6:bsp_dfplayer_decrease_volume	1
+../Core/Src/board_support_package/bsp_dfplayer.c:77:6:bsp_dfplayer_set_volume	1
+../Core/Src/board_support_package/bsp_dfplayer.c:82:6:bsp_dfplayer_get_volume	1
+../Core/Src/board_support_package/bsp_dfplayer.c:87:6:bsp_dfplayer_select_tf	1
+../Core/Src/board_support_package/bsp_dfplayer.c:92:10:bsp_dfplayer_get_data	1
+../Core/Src/board_support_package/bsp_dfplayer.c:97:6:bsp_dfplayer_enable_dac	1
+../Core/Src/board_support_package/bsp_dfplayer.c:102:6:bsp_dfplayer_disable_dac	1

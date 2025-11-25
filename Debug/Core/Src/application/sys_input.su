@@ -1,0 +1,2 @@
+../Core/Src/application/sys_input.c:28:6:sys_input_init	16	static
+../Core/Src/application/sys_input.c:49:6:sys_input_finite_state_machine	16	static

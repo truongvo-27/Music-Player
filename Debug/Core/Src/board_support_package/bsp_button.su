@@ -1,0 +1,8 @@
+../Core/Src/board_support_package/bsp_button.c:25:11:bsp_button_init	8	static
+../Core/Src/board_support_package/bsp_button.c:44:11:bsp_button_set_isr_flag	16	static
+../Core/Src/board_support_package/bsp_button.c:68:20:bsp_button_return_event	24	static
+../Core/Src/board_support_package/bsp_button.c:154:6:HAL_GPIO_EXTI_Callback	16	static
+../Core/Src/board_support_package/bsp_button.c:178:10:bsp_button_get_busy_flag	8	static
+../Core/Src/board_support_package/bsp_button.c:184:10:bsp_button_get_finish_flag	4	static
+../Core/Src/board_support_package/bsp_button.c:189:6:bsp_button_set_finish_flag	4	static
+../Core/Src/board_support_package/bsp_button.c:194:6:bsp_button_reset_finish_flag	4	static
